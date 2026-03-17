@@ -1,0 +1,5 @@
+{
+  "name": "AssetDownloader Pro",
+  "description": "Generate and download AI-powered assets including images, audio, and text documents.",
+  "requestFramePermissions": ["microphone"]
+}
